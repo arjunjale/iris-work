@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Empty on purpose: no keychain access groups, no App Groups, no application identifier,
+	     no Apple Events (the work edition scripts no app). It shares nothing with any other app.
+	     Hardened runtime is on (build.sh). Not sandboxed yet (docs/PLAN.md §6 weighs it). -->
+</dict>
+</plist>

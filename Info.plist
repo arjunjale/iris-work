@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Placeholder bundle id: set the real one before signing with Developer ID (docs/PLAN.md §7). -->
+    <key>CFBundleIdentifier</key><string>com.example.iris.work</string>
+    <key>CFBundleName</key><string>Iris</string>
+    <key>CFBundleDisplayName</key><string>Iris</string>
+    <key>CFBundleExecutable</key><string>Iris</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSSpeechRecognitionUsageDescription</key><string>Iris transcribes audio and video you choose on the Tools page, on this Mac.</string>
+    <!-- iris://settings[/<pane>] -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>com.example.iris.work</string>
+            <key>CFBundleURLSchemes</key><array><string>iris</string></array>
+        </dict>
+    </array>
+</dict>
+</plist>
