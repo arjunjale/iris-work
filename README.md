@@ -5,7 +5,7 @@ of the camera housing at the top of the screen, and a **sidebar** on the right e
 standalone work edition: the island, the Shelf, the Clipboard, Tools, Capture and Ask, with **no
 backend, no account and no network**. Everything stays on this Mac.
 
-All rights reserved. Private code; not licensed for redistribution.
+All rights reserved. The source is public to read; it is not licensed for reuse or redistribution.
 
 ## Build, run, test
 
